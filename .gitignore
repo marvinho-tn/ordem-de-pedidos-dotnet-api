@@ -1,0 +1,75 @@
+# Rider
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+## Build e binários
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+[Aa]rtifacts/
+
+## Pacotes
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.dll
+*.exe
+*.so
+*.dylib
+*.pdb
+
+## Logs e cache
+*.log
+*.tlog
+*.vspscc
+*.user
+*.suo
+*.cache
+*.db
+*.db-shm
+*.db-wal
+
+## Configurações locais
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+secrets.json
+
+## IDEs
+.vs/
+.vscode/
+.idea/
+*.swp
+
+## Testes
+TestResults/
+*.coverage
+*.coveragexml
+*.testlog
+*.trx
+
+## Ferramentas de análise
+*.dotCover
+*.coverage
+*.codecov
+*.opencover.xml
+
+## Docker
+docker-compose.override.yml
+.docker/
+*.dockerfile
+
+## Outros
+*.tmp
+*.bak
+*.old
+*.orig
+*.rej
